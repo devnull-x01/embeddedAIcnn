@@ -1,0 +1,79 @@
+{
+  "checkpoints": [
+    "checkpoints/model_16_best.pt",
+    "checkpoints/model_32_best.pt",
+    "checkpoints/model_64_best.pt",
+    "checkpoints/model_128_best.pt"
+  ],
+  "command": "run_experiment.py --results-root results",
+  "commit_hash": "2566dc6497a2e5761d78ce2354891b2e48e285df",
+  "config": {
+    "adaptive_method": "32-sample confidence threshold with 128-sample fallback",
+    "architecture": "ModulationCNN",
+    "batch_size": 64,
+    "device": "cpu",
+    "epochs": 10,
+    "input": "raw I/Q",
+    "learning_rate": 0.001,
+    "loss": "CrossEntropyLoss",
+    "optimizer": "Adam",
+    "seed": 2026,
+    "snr_values": [
+      -10,
+      -5,
+      0,
+      5,
+      10,
+      15,
+      20
+    ],
+    "window_length": 128,
+    "window_lengths": [
+      16,
+      32,
+      64,
+      128
+    ],
+    "windows_per_pair": 1000
+  },
+  "evaluation_log": "evaluation.log",
+  "evaluation_outputs": [
+    "accuracy_difference_vs_128.png",
+    "adaptive_validation.json",
+    "adaptive_validation_sweep.csv",
+    "adaptive_validation_tradeoff.png",
+    "complexity.csv",
+    "confusion_matrices.csv",
+    "confusion_matrices_counts.png",
+    "confusion_matrices_normalized.png",
+    "metrics.csv",
+    "per_class_metrics.csv",
+    "test_accuracy_vs_snr.png",
+    "test_metrics.json"
+  ],
+  "evaluation_reproducibility": "evaluation_reproducibility.json",
+  "git_worktree_status_at_run": [
+    " M dataset.py",
+    " M evaluate.py",
+    " M requirements.txt",
+    " M tests/test_adaptive.py",
+    " M train.py",
+    "?? ARI5007_project_topics.pdf",
+    "?? adaptive_results_seed2026/",
+    "?? checkpoints_full_seed2026/",
+    "?? run_experiment.py",
+    "?? term_project_guideline.pdf",
+    "?? tests/test_project_pipeline.py"
+  ],
+  "seed": 2026,
+  "source_files_sha256": {
+    "adaptive.py": "8edb512fd436e10ef7f16de66cec92f05eb8286e3537d8a36a6910dde9328509",
+    "dataset.py": "35071f5689af93dfcb1239f4570633fb8c1c3bb3396e2a1da9f8b514271a86f0",
+    "evaluate.py": "5acbfb6e7ed1276faaf22def1d8874a8b55def6b8c5c4dbdac4a46bf18ef63e8",
+    "model.py": "aa2b2033e330b47f35ec4d5f780b2f9d69812d3ef11643703dc3604a6ca907bd",
+    "run_experiment.py": "be1d9f54fe18c30c30f3178cfa3022b7145ff758767079493afb17a4a7ad3666",
+    "signals.py": "a03357cc1068c91ed0efbb1555b348d5687b870641d8c7db254917c5a394096e",
+    "train.py": "b4c206e4707f47bc67c3f1f29edad85c3f0107465080535fd5b6eed07bccbdb0"
+  },
+  "training_log": "training.log"
+}

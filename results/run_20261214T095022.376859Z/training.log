@@ -1,0 +1,44 @@
+X_16: epoch 1/10, loss=0.9953, validation_accuracy=0.5775
+X_16: epoch 2/10, loss=0.7987, validation_accuracy=0.5914
+X_16: epoch 3/10, loss=0.7563, validation_accuracy=0.6063
+X_16: epoch 4/10, loss=0.7242, validation_accuracy=0.5994
+X_16: epoch 5/10, loss=0.7075, validation_accuracy=0.6105
+X_16: epoch 6/10, loss=0.6973, validation_accuracy=0.5927
+X_16: epoch 7/10, loss=0.6901, validation_accuracy=0.6146
+X_16: epoch 8/10, loss=0.6840, validation_accuracy=0.6292
+X_16: epoch 9/10, loss=0.6776, validation_accuracy=0.6410
+X_16: epoch 10/10, loss=0.6711, validation_accuracy=0.6444
+16-sample: best validation accuracy=0.6444; validation accuracy by SNR={-10: 0.3822222352027893, -5: 0.402222216129303, 0: 0.5888888835906982, 5: 0.7333333492279053, 10: 0.7977777719497681, 15: 0.8066666722297668, 20: 0.800000011920929}; checkpoint=results/run_20261214T095022.376859Z/checkpoints/model_16_best.pt
+X_32: epoch 1/10, loss=0.9671, validation_accuracy=0.5971
+X_32: epoch 2/10, loss=0.7414, validation_accuracy=0.6162
+X_32: epoch 3/10, loss=0.7190, validation_accuracy=0.6324
+X_32: epoch 4/10, loss=0.7007, validation_accuracy=0.6225
+X_32: epoch 5/10, loss=0.6844, validation_accuracy=0.6257
+X_32: epoch 6/10, loss=0.6708, validation_accuracy=0.6044
+X_32: epoch 7/10, loss=0.6613, validation_accuracy=0.6413
+X_32: epoch 8/10, loss=0.6536, validation_accuracy=0.6124
+X_32: epoch 9/10, loss=0.6459, validation_accuracy=0.6695
+X_32: epoch 10/10, loss=0.6394, validation_accuracy=0.6752
+32-sample: best validation accuracy=0.6752; validation accuracy by SNR={-10: 0.3844444453716278, -5: 0.46000000834465027, 0: 0.6600000262260437, 5: 0.7222222089767456, 10: 0.8266666531562805, 15: 0.8288888931274414, 20: 0.8444444537162781}; checkpoint=results/run_20261214T095022.376859Z/checkpoints/model_32_best.pt
+X_64: epoch 1/10, loss=0.9461, validation_accuracy=0.6092
+X_64: epoch 2/10, loss=0.6848, validation_accuracy=0.6254
+X_64: epoch 3/10, loss=0.6666, validation_accuracy=0.6698
+X_64: epoch 4/10, loss=0.6592, validation_accuracy=0.6905
+X_64: epoch 5/10, loss=0.6538, validation_accuracy=0.6206
+X_64: epoch 6/10, loss=0.6457, validation_accuracy=0.6184
+X_64: epoch 7/10, loss=0.6400, validation_accuracy=0.6241
+X_64: epoch 8/10, loss=0.6331, validation_accuracy=0.6317
+X_64: epoch 9/10, loss=0.6253, validation_accuracy=0.6819
+X_64: epoch 10/10, loss=0.6189, validation_accuracy=0.7133
+64-sample: best validation accuracy=0.7133; validation accuracy by SNR={-10: 0.41333332657814026, -5: 0.5199999809265137, 0: 0.6977777481079102, 5: 0.7511110901832581, 10: 0.8622221946716309, 15: 0.8777777552604675, 20: 0.8711110949516296}; checkpoint=results/run_20261214T095022.376859Z/checkpoints/model_64_best.pt
+X_128: epoch 1/10, loss=0.9302, validation_accuracy=0.6225
+X_128: epoch 2/10, loss=0.6348, validation_accuracy=0.6435
+X_128: epoch 3/10, loss=0.6126, validation_accuracy=0.6279
+X_128: epoch 4/10, loss=0.6068, validation_accuracy=0.6235
+X_128: epoch 5/10, loss=0.6055, validation_accuracy=0.6298
+X_128: epoch 6/10, loss=0.6021, validation_accuracy=0.6244
+X_128: epoch 7/10, loss=0.5990, validation_accuracy=0.6260
+X_128: epoch 8/10, loss=0.5974, validation_accuracy=0.6502
+X_128: epoch 9/10, loss=0.5928, validation_accuracy=0.6343
+X_128: epoch 10/10, loss=0.5914, validation_accuracy=0.7613
+128-sample: best validation accuracy=0.7613; validation accuracy by SNR={-10: 0.3866666555404663, -5: 0.6066666841506958, 0: 0.7111111283302307, 5: 0.7444444298744202, 10: 0.9311110973358154, 15: 0.9733333587646484, 20: 0.9755555391311646}; checkpoint=results/run_20261214T095022.376859Z/checkpoints/model_128_best.pt

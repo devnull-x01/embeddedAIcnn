@@ -1,0 +1,31 @@
+{
+  "checkpoint_evaluation_reproduced": true,
+  "compared_artifacts": [
+    "accuracy_difference_vs_128.png",
+    "adaptive_validation.json",
+    "adaptive_validation_sweep.csv",
+    "adaptive_validation_tradeoff.png",
+    "complexity.csv",
+    "confusion_matrices.csv",
+    "confusion_matrices_counts.png",
+    "confusion_matrices_normalized.png",
+    "metrics.csv",
+    "per_class_metrics.csv",
+    "test_accuracy_vs_snr.png",
+    "test_metrics.json"
+  ],
+  "sha256": {
+    "accuracy_difference_vs_128.png": "c0afa26206743522a8754bc95e16faffce05fe10f36debf504f8dcf9a8c9403d",
+    "adaptive_validation.json": "5d06201623f52c67bebcf2f150691c184c369ab3658a9c4fd13912ce5e8bdb80",
+    "adaptive_validation_sweep.csv": "3cb1baef1f4f62a9689972d5842b0b6c66e7e286c585cb8a60a544fd7057126e",
+    "adaptive_validation_tradeoff.png": "c685ec07c0d06ae4adcabb118ae36c3f8fd804036d083aa6f109d2cd3385dbc1",
+    "complexity.csv": "d76c953445782f54e1d7366d2ffe157bef87e5e08e066b713a0845f9585e59cf",
+    "confusion_matrices.csv": "ef53151847a8c491c1215d5edde0c6df4e27fedaa8e5b309ece2987efbfabaaa",
+    "confusion_matrices_counts.png": "0e7a06c7ab2fddce0a8851a6aa675610915b66f3903cc78df39ee7d0c4cffed4",
+    "confusion_matrices_normalized.png": "135b252be7d1d40603d290b80d7d3a467bb6eabc62b9796fbd15ae36035b97a1",
+    "metrics.csv": "f03ec138615f5dd719220bcd9d561b422c446fe1635f8362b19844f6bce9d6c4",
+    "per_class_metrics.csv": "b97b88b060f7b4f86887d9d0cb59c4a3619c06341770edbc50dd01c9c63ce0d9",
+    "test_accuracy_vs_snr.png": "7f3c9fc95ce139ae4e4e32bd02750e766941f44a05fbefbbe771814a3a369514",
+    "test_metrics.json": "ef4094e980c56c6fe151fcb82728eaa188127094f1fb07c25538e00047d69393"
+  }
+}

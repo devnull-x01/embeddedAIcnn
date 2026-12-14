@@ -70,6 +70,7 @@ class AdaptiveInferenceTests(unittest.TestCase):
             result["fallback"],
             1.0,
         )
+        self.assertEqual(metrics["fallback_rate"], 1.0)
         self.assertEqual(metrics["average_macs"], estimate_macs(32) + estimate_macs(128))
 
     def test_mixed_fallback_preserves_order(self):
@@ -83,6 +84,18 @@ class AdaptiveInferenceTests(unittest.TestCase):
         self.assertEqual(self.long_model.seen_rows, [30, 40])
         self.assertEqual(result["fallback"].tolist(), [False, False, True, True])
         np.testing.assert_array_equal(result["predictions"], [0, 1, 0, 1])
+        metrics = _metrics(
+            result["short_predictions"],
+            result["long_predictions"],
+            np.array([0, 1, 0, 1]),
+            result["fallback"],
+            0.95,
+        )
+        self.assertEqual(metrics["fallback_rate"], 0.5)
+        self.assertEqual(
+            metrics["average_macs"],
+            estimate_macs(32) + 0.5 * estimate_macs(128),
+        )
 
     def test_threshold_operating_points_include_extremes(self):
         thresholds = _thresholds(np.array([0.2, 0.5, 0.9]))

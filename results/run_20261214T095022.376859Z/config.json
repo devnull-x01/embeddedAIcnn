@@ -1,0 +1,29 @@
+{
+  "adaptive_method": "32-sample confidence threshold with 128-sample fallback",
+  "architecture": "ModulationCNN",
+  "batch_size": 64,
+  "device": "cpu",
+  "epochs": 10,
+  "input": "raw I/Q",
+  "learning_rate": 0.001,
+  "loss": "CrossEntropyLoss",
+  "optimizer": "Adam",
+  "seed": 2026,
+  "snr_values": [
+    -10,
+    -5,
+    0,
+    5,
+    10,
+    15,
+    20
+  ],
+  "window_length": 128,
+  "window_lengths": [
+    16,
+    32,
+    64,
+    128
+  ],
+  "windows_per_pair": 1000
+}
