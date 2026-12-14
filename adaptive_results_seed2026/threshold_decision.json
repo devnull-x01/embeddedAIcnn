@@ -1,0 +1,17 @@
+{
+  "selected": {
+    "threshold": 0.42222484946250916,
+    "accuracy": 0.7250793650793651,
+    "fallback_rate": 0.08952380952380952,
+    "average_macs": 73811.13904761904,
+    "rescued_predictions": 84,
+    "spoiled_predictions": 47,
+    "fallback_count": 282
+  },
+  "always_long_accuracy": 0.734920634920635,
+  "tolerance": 0.01,
+  "always_short_macs": 54368,
+  "always_long_macs": 217184,
+  "rationale": "Lowest estimated MACs within 1 percentage point of always-long accuracy.",
+  "exploratory": false
+}
